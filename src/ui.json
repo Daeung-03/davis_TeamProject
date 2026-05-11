@@ -1,0 +1,192 @@
+[
+  {
+    "id": "root",
+    "component": "Row",
+    "children": [
+      "options-column",
+      "map-column",
+      "dashboard-column"
+    ],
+    "align": "stretch",
+    "justify": "spaceBetween"
+  },
+  {
+    "id": "options-column",
+    "component": "Column",
+    "children": [
+      "options-header",
+      "time-period-label",
+      "time-period-range",
+      "weekend-label",
+      "weekend-picker",
+      "age-group-label",
+      "age-group-picker"
+    ],
+    "weight": 1,
+    "align": "start",
+    "justify": "start",
+    "style": {
+      "padding": "10px",
+      "borderRight": "1px solid #ccc",
+      "minWidth": "220px"
+    }
+  },
+  {
+    "id": "options-header",
+    "component": "Text",
+    "text": "옵션 설정",
+    "variant": "h3",
+    "weight": 0
+  },
+  {
+    "id": "time-period-label",
+    "component": "Text",
+    "text": "시간대 설정",
+    "variant": "caption",
+    "weight": 0
+  },
+  {
+    "id": "time-period-range",
+    "component": "Row",
+    "children": [
+      "time-period-start-slider",
+      "time-period-end-slider"
+    ],
+    "justify": "spaceBetween",
+    "align": "center",
+    "weight": 0
+  },
+  {
+    "id": "time-period-start-slider",
+    "component": "Slider",
+    "label": "시작 시간",
+    "value": {
+      "path": "/options/timePeriodStart"
+    },
+    "min": 0,
+    "max": 24,
+    "weight": 1
+  },
+  {
+    "id": "time-period-end-slider",
+    "component": "Slider",
+    "label": "종료 시간",
+    "value": {
+      "path": "/options/timePeriodEnd"
+    },
+    "min": 0,
+    "max": 24,
+    "weight": 1
+  },
+  {
+    "id": "weekend-label",
+    "component": "Text",
+    "text": "주말/평일 설정",
+    "variant": "caption",
+    "weight": 0
+  },
+  {
+    "id": "weekend-picker",
+    "component": "ChoicePicker",
+    "label": "요일",
+    "value": {
+      "path": "/options/dayType"
+    },
+    "options": [
+      {
+        "label": "평일",
+        "value": "weekday"
+      },
+      {
+        "label": "주말",
+        "value": "weekend"
+      }
+    ],
+    "variant": "multiSelect",
+    "displayStyle": "chips",
+    "filterable": false,
+    "weight": 0
+  },
+  {
+    "id": "age-group-label",
+    "component": "Text",
+    "text": "연령대 선택",
+    "variant": "caption",
+    "weight": 0
+  },
+  {
+    "id": "age-group-picker",
+    "component": "ChoicePicker",
+    "label": "연령대",
+    "value": {
+      "path": "/options/ageGroups"
+    },
+    "options": [
+      {
+        "label": "아동",
+        "value": "child"
+      },
+      {
+        "label": "청소년",
+        "value": "teen"
+      },
+      {
+        "label": "중고생",
+        "value": "student"
+      },
+      {
+        "label": "일반",
+        "value": "adult"
+      },
+      {
+        "label": "우대권",
+        "value": "privileged"
+      }
+    ],
+    "variant": "multiSelect",
+    "displayStyle": "checkbox",
+    "filterable": false,
+    "weight": 0
+  },
+  {
+    "id": "map-column",
+    "component": "Column",
+    "children": [
+      "custom-image"
+    ],
+    "weight": 3,
+    "align": "center",
+    "justify": "center",
+    "style": {
+      "borderRight": "1px solid #ccc",
+      "minWidth": "400px"
+    }
+  },
+  {
+    "id": "custom-image",
+    "component": "Image",
+    "url": "https://www.jiraksil.com/files/service_meta/quiz_20240402_660bcf51735f7.jpg",
+    "fit": "contain",
+    "variant": "mediumFeature"
+  },
+  {
+    "id": "dashboard-column",
+    "component": "Column",
+    "children": [
+      "dashboard-placeholder"
+    ],
+    "weight": 2,
+    "align": "start",
+    "justify": "start",
+    "style": {
+      "padding": "10px",
+      "minWidth": "300px"
+    }
+  },
+  {
+    "id": "dashboard-placeholder",
+    "component": "Text",
+    "text": "선택한 역 대쉬보드 영역",
+    "variant": "body"
+  }
+]
