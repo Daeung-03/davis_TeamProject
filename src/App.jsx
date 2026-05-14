@@ -153,7 +153,7 @@ function App() {
           </div>
         ) : (
           <>
-            <h2 style={{ borderBottom: '3px solid #333', paddingBottom: '15px', marginTop: 0 }}>{currentData.name} 실시간 현황</h2>
+            <h2 style={{ borderBottom: '3px solid #333', paddingBottom: '15px', marginTop: 0 }}>{currentData.name}</h2>
             
             <div style={{ marginTop: '20px', backgroundColor: '#f8f9fa', padding: '20px', borderRadius: '12px' }}>
               <p style={{ margin: 0, fontSize: '14px', color: '#666' }}>조건 반영 합산 방문객</p>
